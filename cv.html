@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kabuye Sharif — CV / Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="cv.css" />
+</head>
+<body>
+
+  <!-- TOP TOOLBAR (hidden on print) -->
+  <div class="toolbar no-print">
+    <a href="index.html" class="tb-back"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+    <div class="tb-right">
+      <button class="tb-btn tb-download" onclick="window.print()">
+        <i class="fas fa-download"></i> Download PDF
+      </button>
+      <button class="tb-btn tb-print" onclick="window.print()">
+        <i class="fas fa-print"></i> Print
+      </button>
+    </div>
+  </div>
+
+  <!-- CV DOCUMENT -->
+  <div class="cv-page" id="cvPage">
+
+    <!-- ══════════ HEADER ══════════ -->
+    <header class="cv-header">
+      <div class="cv-header-left">
+        <!--
+          ╔═══════════════════════════════════════════╗
+          ║  PROFILE PHOTO — REPLACE INSTRUCTIONS     ║
+          ║  Replace the <div class="cv-avatar"> with:║
+          ║  <img src="photo.jpg" alt="Kabuye Sharif" ║
+          ║       class="cv-photo" />                 ║
+          ╚═══════════════════════════════════════════╝
+        -->
+        <div class="cv-avatar">KS</div>
+        <!-- Replace with: <img src="photo.jpg" alt="Kabuye Sharif" class="cv-photo"> -->
+      </div>
+
+      <div class="cv-header-right">
+        <h1 class="cv-name">Kabuye Sharif</h1>
+        <p class="cv-role">Full-Stack Developer &nbsp;·&nbsp; Firebase Specialist</p>
+
+        <div class="cv-contacts">
+          <a href="mailto:kabuyesharif30@gmail.com" class="cv-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>kabuyesharif30@gmail.com</span>
+          </a>
+          <a href="tel:+256709553026" class="cv-contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+256 709 553 026</span>
+          </a>
+          <a href="https://wa.me/256709553026" class="cv-contact-item" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <span>wa.me/256709553026</span>
+          </a>
+          <div class="cv-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Kampala, Uganda 🇺🇬</span>
+          </div>
+          <a href="#" class="cv-contact-item" target="_blank">
+            <i class="fab fa-github"></i>
+            <span>github.com/kabuyesharif</span>
+          </a>
+          <a href="#" class="cv-contact-item" target="_blank">
+            <i class="fab fa-linkedin"></i>
+            <span>linkedin.com/in/kabuyesharif</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ══════════ BODY — Two Columns ══════════ -->
+    <div class="cv-body">
+
+      <!-- LEFT COLUMN -->
+      <div class="cv-left">
+
+        <!-- PROFILE SUMMARY -->
+        <section class="cv-section">
+          <h2 class="cv-sec-title">Profile</h2>
+          <p class="cv-text">
+            Full-stack developer & Firebase specialist pursuing a BSc in Information Technology at Muteesa I Royal University, Kampala.
+            I build production-grade web applications solving real-world African business problems—from healthcare & fintech platforms
+            to education portals. My expertise spans modern JavaScript (ES6+), Firebase/Firestore, Node.js backend systems, and immersive
+            UI/UX design. I'm committed to clean code, security best practices, and delivering scalable solutions that exceed expectations.
+          </p>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="cv-section">
+          <h2 class="cv-sec-title">Education</h2>
+
+          <div class="cv-entry">
+            <div class="cv-entry-header">
+              <div>
+                <p class="cv-entry-title">BSc Information Technology</p>
+                <p class="cv-entry-org">Muteesa I Royal University (MRU)</p>
+              </div>
+              <span class="cv-badge">2024 – Present</span>
+            </div>
+            <ul class="cv-list">
+              <li>Coursework: Scripting Languages (ICT2205B), Database Management, Networking, Statistics</li>
+              <li>Delivered 6+ production-grade web projects in 2024 as university assignments</li>
+              <li>Self-directed learning: Firebase, Three.js, GSAP, Playwright automation, CSS architecture</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="cv-section">
+          <h2 class="cv-sec-title">Key Projects</h2>
+
+          <div class="cv-entry">
+            <div class="cv-entry-header">
+              <div>
+                <p class="cv-entry-title">PearlCare Dental Clinic</p>
+              <span class="cv-badge">2026</span>
+            </div>
+            <ul class="cv-list">
+              <li>5-page public website + full admin CMS panel for clinic management</li>
+              <li>Appointment booking system with real-time conflict detection & validation</li>
+              <li>Secure photo upload with admin review workflow & Nodemailer notifications</li>
+              <li>Database optimization, security hardening, environment variables, .gitignore best practices</li>
+            </ul>
+          </div>
+
+          <div class="cv-entry">
+            <div class="cv-entry-header">
+              <div>
+                <p class="cv-entry-title">BrightSmile Dental Clinic</p>
+              <span class="cv-badge">2026</span>
+            </div>
+            <ul class="cv-list">
+              <li>Firebase Firestore NoSQL backend with role-based Firebase Authentication</li>
+              <li>Modular per-file CSS architecture (30 files, 2,000+ lines) for maintainability</li>
+              <li>6 admin CMS pages with complete CRUD operations & real-time content updates</li>
+            </ul>
+          </div>
+
+          <div class="cv-entry">
+            <div class="cv-entry-header">
+              <div>
+                <p class="cv-entry-title">CBS PEWOSA SACCO</p>
+              <span class="cv-badge">2026</span>
+            </div>
+            <ul class="cv-list">
+              <li>9-page premium website for a Buganda Kingdom SACCO & Insurance Group</li>
+              <li>3D canvas hero animations, particle effects, advanced loan calculator, responsive masonry gallery</li>
+              <li>36/36 Playwright automated tests ensuring 100% coverage across all pages and device viewports</li>
+            </ul>
+          </div>
+
+          <div class="cv-entry">
+            <div class="cv-entry-header">
+              <div>
+                <p class="cv-entry-title">Uganda School Portal</p>
+              <span class="cv-badge">2026</span>
+            </div>
+            <ul class="cv-list">
+              <li>MTN MoMo, Airtel Money & Pesapal payment integrations for Ugandan markets</li>
+              <li>Africa's Talking SMS integration, DPPA 2019 privacy compliance & data encryption</li>
+              <li>Complete NCDC/UNEB curriculum structure + student & parent portal system</li>
+            </ul>
+          </div>
+
+          <div class="cv-entry">
+            <div class="cv-entry-header">
+              <div>
+                <p class="cv-entry-title">Epic Hotel — Kampala</p>
+              <span class="cv-badge">2026</span>
+            </div>
+            <ul class="cv-list">
+              <li>Three.js particle hero engine with real-time rendering & smooth 60fps animations</li>
+              <li>GSAP ScrollTrigger parallax effects, CSS 3D card tilt physics, magnetic button interactions</li>
+              <li>Premium Navy/Gold Liquid Glass aesthetic with Calistoga & Cormorant typography</li>
+            </ul>
+          </div>
+
+        </section>
+
+      </div><!-- /cv-left -->
+
+      <!-- RIGHT COLUMN -->
+      <div class="cv-right">
+
+        <!-- TECHNICAL SKILLS -->
+        <section class="cv-section">
+          <h2 class="cv-sec-title">Technical Skills</h2>
+
+          <p class="cv-skill-group-label">Languages & Markup</p>
+          <div class="cv-tags">
+            <span class="cv-tag">HTML5</span>
+            <span class="cv-tag">CSS3</span>
+            <span class="cv-tag">JavaScript (ES6+)</span>
+            <span class="cv-tag">Python</span>
+            <span class="cv-tag">SQL</span>
+          </div>
+
+          <p class="cv-skill-group-label">Frameworks & Libraries</p>
+          <div class="cv-tags">
+            <span class="cv-tag">Node.js</span>
+            <span class="cv-tag">Express.js</span>
+            <span class="cv-tag">Bootstrap 5</span>
+            <span class="cv-tag">EJS</span>
+            <span class="cv-tag">Three.js</span>
+            <span class="cv-tag">GSAP</span>
+            <span class="cv-tag">Playwright</span>
+          </div>
+
+          <p class="cv-skill-group-label">Databases & Backend</p>
+          <div class="cv-tags">
+            <span class="cv-tag">Firebase / Firestore</span>
+            <span class="cv-tag">SQLite / sql.js</span>
+            <span class="cv-tag">REST APIs</span>
+            <span class="cv-tag">Nodemailer</span>
+            <span class="cv-tag">Authentication & Security</span>
+          </div>
+
+          <p class="cv-skill-group-label">Tools & Platforms</p>
+          <div class="cv-tags">
+            <span class="cv-tag">Git / GitHub</span>
+            <span class="cv-tag">Firebase Hosting</span>
+            <span class="cv-tag">VS Code</span>
+            <span class="cv-tag">Figma</span>
+            <span class="cv-tag">Playwright Testing</span>
+            <span class="cv-tag">npm / yarn</span>
+            <span class="cv-tag">Chrome DevTools</span>
+          </div>
+        </section>
+
+        <!-- SKILL PROFICIENCY -->
+        <section class="cv-section">
+          <h2 class="cv-sec-title">Proficiency</h2>
+
+          <div class="cv-bar-row">
+            <div class="cv-bar-label"><span>HTML5 / CSS3</span><span>92%</span></div>
+            <div class="cv-bar-track"><div class="cv-bar-fill" style="width:92%"></div></div>
+          </div>
+          <div class="cv-bar-row">
+            <div class="cv-bar-label"><span>JavaScript (ES6+)</span><span>85%</span></div>
+            <div class="cv-bar-track"><div class="cv-bar-fill" style="width:85%"></div></div>
+          </div>
+          <div class="cv-bar-row">
+            <div class="cv-bar-label"><span>Firebase / Firestore</span><span>87%</span></div>
+            <div class="cv-bar-track"><div class="cv-bar-fill" style="width:87%"></div></div>
+          </div>
+          <div class="cv-bar-row">
+            <div class="cv-bar-label"><span>Node.js / Express</span><span>80%</span></div>
+            <div class="cv-bar-track"><div class="cv-bar-fill" style="width:80%"></div></div>
+          </div>
+          <div class="cv-bar-row">
+            <div class="cv-bar-label"><span>Bootstrap 5</span><span>90%</span></div>
+            <div class="cv-bar-track"><div class="cv-bar-fill" style="width:90%"></div></div>
+          </div>
+          <div class="cv-bar-row">
+            <div class="cv-bar-label"><span>Python</span><span>72%</span></div>
+            <div class="cv-bar-track"><div class="cv-bar-fill" style="width:72%"></div></div>
+          </div>
+          <div class="cv-bar-row">
+            <div class="cv-bar-label"><span>Playwright Testing</span><span>82%</span></div>
+            <div class="cv-bar-track"><div class="cv-bar-fill" style="width:82%"></div></div>
+          </div>
+        </section>
+
+        <!-- AREAS OF INTEREST -->
+        <section class="cv-section">
+          <h2 class="cv-sec-title">Focus Areas</h2>
+          <div class="cv-tags">
+            <span class="cv-tag-teal">African Fintech & PayTech</span>
+            <span class="cv-tag-teal">EdTech & Learning Platforms</span>
+            <span class="cv-tag-teal">Web Security & Privacy</span>
+            <span class="cv-tag-teal">Cloud Architecture & Firebase</span>
+            <span class="cv-tag-teal">UI/UX Design & Animation</span>
+            <span class="cv-tag-teal">Full-Stack Development</span>
+          </div>
+        </section>
+
+        <!-- SOFT SKILLS -->
+        <section class="cv-section">
+          <h2 class="cv-sec-title">Soft Skills</h2>
+          <div class="cv-soft-list">
+            <div class="cv-soft-item"><i class="fas fa-check-circle"></i> Problem-Solving & Debugging</div>
+            <div class="cv-soft-item"><i class="fas fa-check-circle"></i> Self-Learning & Adaptability</div>
+            <div class="cv-soft-item"><i class="fas fa-check-circle"></i> Attention to Detail</div>
+            <div class="cv-soft-item"><i class="fas fa-check-circle"></i> Clear Communication</div>
+            <div class="cv-soft-item"><i class="fas fa-check-circle"></i> Team Collaboration</div>
+            <div class="cv-soft-item"><i class="fas fa-check-circle"></i> Time Management & Deadline-Driven</div>
+          </div>
+        </section>
+
+        <!-- LANGUAGES -->
+        <section class="cv-section">
+          <h2 class="cv-sec-title">Languages</h2>
+          <div class="cv-lang-row"><span>English</span><span class="cv-lang-level">Fluent</span></div>
+          <div class="cv-lang-row"><span>Luganda</span><span class="cv-lang-level">Native</span></div>
+        </section>
+
+        <!-- REFERENCES -->
+        <section class="cv-section">
+          <h2 class="cv-sec-title">Reference</h2>
+          <div class="cv-ref">
+            <p class="cv-ref-name">David Matovu</p>
+            <p class="cv-ref-role">Engineer & Educator, Muteesa I Royal University</p>
+            <a href="mailto:davidmatovu88@gmail.com" class="cv-ref-contact">davidmatovu88@gmail.com</a>
+            <a href="tel:+256771626807" class="cv-ref-contact">+256 771 626 807</a>
+          </div>
+        </section>
+
+      </div><!-- /cv-right -->
+
+    </div><!-- /cv-body -->
+
+    <!-- CV FOOTER -->
+    <div class="cv-footer">
+      <span>Kabuye Sharif &nbsp;·&nbsp; Full-Stack Developer &nbsp;·&nbsp; Kampala, Uganda</span>
+      <span>kabuyesharif30@gmail.com &nbsp;|&nbsp; +256 709 553 026</span>
+    </div>
+
+  </div><!-- /cv-page -->
+
+</body>
+</html>

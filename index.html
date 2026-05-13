@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kabuye Sharif — Full-Stack Developer & Firebase Specialist based in Kampala, Uganda." />
+  <meta name="keywords" content="web developer Uganda, Firebase developer, full-stack developer Kampala" />
+  <meta property="og:title" content="Kabuye Sharif | Full-Stack Developer" />
+  <meta property="og:description" content="Building production-grade digital experiences from Kampala, Uganda." />
+  <title>Kabuye Sharif | Full-Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo">KS.</a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="cv.html" target="_blank" class="nav-cta">
+          <i class="fas fa-download"></i> Download CV
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mob-nav" id="mobNav" aria-hidden="true">
+    <button class="mob-close" id="mobClose"><i class="fas fa-times"></i></button>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="cv.html" target="_blank" class="btn btn-primary mob-cv-btn">
+      <i class="fas fa-download"></i> Download CV
+    </a>
+  </div>
+
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="glow-blob glow-blob-1"></div>
+    <div class="glow-blob glow-blob-2"></div>
+
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Open to opportunities &nbsp;·&nbsp; Uganda 🇺🇬
+          </div>
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">KABUYE<br />SHARIF</h1>
+          <div class="hero-role">
+            <span id="typed"></span><span class="cursor-blink"></span>
+          </div>
+          <p class="hero-desc">
+            Full-stack developer building production-grade digital experiences from Kampala, Uganda.
+            Specializing in JavaScript ecosystems, Firebase solutions, and real-world web systems
+            tailored for African businesses.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary"><i class="fas fa-eye"></i> View My Work</a>
+            <a href="cv.html" target="_blank" class="btn btn-outline"><i class="fas fa-download"></i> Download CV</a>
+            <a href="https://wa.me/256709553026?text=Hi%20Kabuye%2C%20I%20saw%20your%20portfolio!" class="btn btn-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hstat"><div class="hstat-num" data-count="6">0</div><div class="hstat-label">Projects Built</div></div>
+            <div class="hstat"><div class="hstat-num" data-count="2">0</div><div class="hstat-label">Years Learning</div></div>
+            <div class="hstat"><div class="hstat-num" data-count="9">0</div><div class="hstat-label">Tech Stacks</div></div>
+            <div class="hstat"><div class="hstat-num" data-count="100">0</div><div class="hstat-label">% Committed</div></div>
+          </div>
+        </div>
+
+        <div class="hero-visual fade-up d1">
+          <div class="hero-photo-frame">
+            <img src="profile.png" alt="Kabuye Sharif" class="hero-photo" />
+            <div class="hero-frame-ring"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════ ABOUT ═══════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-text-col fade-up">
+          <h2 class="sec-title">Building the web,<br /><span>one line at a time.</span></h2>
+          <p class="about-body">
+            I'm a passionate full-stack developer currently pursuing a BSc in Information Technology
+            at Muteesa I Royal University (MRU), Kampala. I don't just build academic projects —
+            I build real, production-grade applications that solve problems for actual businesses
+            across Uganda and beyond.
+          </p>
+          <p class="about-body">
+            From dental clinic systems and SACCO platforms to school portals and luxury hotel websites,
+            I bring clean code, exceptional UI, and obsessive attention to detail to every project.
+          </p>
+          <ul class="about-checks">
+            <li><i class="fas fa-graduation-cap"></i> BSc IT — Muteesa I Royal University, Kampala</li>
+            <li><i class="fas fa-map-marker-alt"></i> Based in Kampala, Uganda · Available Remotely</li>
+            <li><i class="fas fa-code"></i> Full-Stack Developer · Firebase Specialist</li>
+            <li><i class="fas fa-globe-africa"></i> Focused on African fintech & digital solutions</li>
+          </ul>
+          <a href="cv.html" target="_blank" class="btn btn-outline"><i class="fas fa-file-alt"></i> View Full Resume</a>
+        </div>
+
+        <div class="about-visual-col fade-up d1">
+          <div class="about-img-frame">
+            <div class="about-img-box">
+              <img src="potrait.png" alt="Kabuye Sharif" class="profile-photo" />
+            </div>
+            <div class="about-outline"></div>
+            <div class="float-badge bl"><div class="badge-num">6+</div><div class="badge-txt">Projects Done</div></div>
+            <div class="float-badge tr"><div class="badge-num">🇺🇬</div><div class="badge-txt">Kampala, UG</div></div>
+          </div>
+
+          <div class="stat-row">
+            <div class="stat-card fade-up d1"><div class="stat-num" data-count="6">0</div><div class="stat-lbl">Projects</div></div>
+            <div class="stat-card fade-up d2"><div class="stat-num" data-count="9">0</div><div class="stat-lbl">Stacks</div></div>
+            <div class="stat-card fade-up d3"><div class="stat-num" data-count="100">0</div><div class="stat-lbl">% Dedicated</div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════ SKILLS ═══════════ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head fade-up">
+        <h2 class="sec-title">Technical <span>Expertise</span></h2>
+      </div>
+      <div class="skills-layout">
+        <div class="fade-up">
+          <p class="col-title">Core Development Skills</p>
+          <div class="skill-row"><div class="skill-hd"><span class="skill-nm">HTML5 / CSS3</span><span class="skill-pct">92%</span></div><div class="skill-track"><div class="skill-fill" data-w="92"></div></div></div>
+          <div class="skill-row"><div class="skill-hd"><span class="skill-nm">JavaScript (ES6+)</span><span class="skill-pct">85%</span></div><div class="skill-track"><div class="skill-fill" data-w="85"></div></div></div>
+          <div class="skill-row"><div class="skill-hd"><span class="skill-nm">Firebase / Firestore</span><span class="skill-pct">87%</span></div><div class="skill-track"><div class="skill-fill" data-w="87"></div></div></div>
+          <div class="skill-row"><div class="skill-hd"><span class="skill-nm">Node.js / Express.js</span><span class="skill-pct">80%</span></div><div class="skill-track"><div class="skill-fill" data-w="80"></div></div></div>
+          <div class="skill-row"><div class="skill-hd"><span class="skill-nm">Bootstrap 5 / CSS Grid</span><span class="skill-pct">90%</span></div><div class="skill-track"><div class="skill-fill" data-w="90"></div></div></div>
+          <div class="skill-row"><div class="skill-hd"><span class="skill-nm">Python</span><span class="skill-pct">72%</span></div><div class="skill-track"><div class="skill-fill" data-w="72"></div></div></div>
+          <div class="skill-row"><div class="skill-hd"><span class="skill-nm">SQL / Databases</span><span class="skill-pct">74%</span></div><div class="skill-track"><div class="skill-fill" data-w="74"></div></div></div>
+        </div>
+        <div class="fade-up d1">
+          <p class="col-title">Tools & Technologies</p>
+          <div class="tools-cloud">
+            <span class="tool-pill"><i class="fab fa-git-alt"></i> Git / GitHub</span>
+            <span class="tool-pill"><i class="fas fa-fire"></i> Firebase</span>
+            <span class="tool-pill"><i class="fas fa-code"></i> VS Code</span>
+            <span class="tool-pill"><i class="fab fa-node-js"></i> Node.js</span>
+            <span class="tool-pill"><i class="fas fa-plug"></i> REST APIs</span>
+            <span class="tool-pill"><i class="fas fa-database"></i> sql.js</span>
+            <span class="tool-pill"><i class="fab fa-bootstrap"></i> Bootstrap 5</span>
+            <span class="tool-pill"><i class="fas fa-paint-brush"></i> Figma</span>
+            <span class="tool-pill"><i class="fas fa-server"></i> Express.js</span>
+            <span class="tool-pill"><i class="fab fa-python"></i> Python</span>
+            <span class="tool-pill"><i class="fas fa-envelope"></i> Nodemailer</span>
+            <span class="tool-pill"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
+          </div>
+          <p class="col-title" style="margin-top:36px;">Focus Areas</p>
+          <div class="tools-cloud">
+            <span class="tool-pill"><i class="fas fa-money-bill-wave"></i> Fintech (MoMo, Pesapal)</span>
+            <span class="tool-pill"><i class="fas fa-graduation-cap"></i> EdTech</span>
+            <span class="tool-pill"><i class="fas fa-shield-alt"></i> Web Security</span>
+            <span class="tool-pill"><i class="fas fa-cloud"></i> Cloud / Firebase</span>
+            <span class="tool-pill"><i class="fas fa-palette"></i> UI/UX Design</span>
+            <span class="tool-pill"><i class="fas fa-globe-africa"></i> African Tech</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════ SERVICES ═══════════ -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head fade-up">
+        <h2 class="sec-title">Services I <span>Deliver</span></h2>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card fade-up">
+          <div class="svc-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3 class="svc-title">Web Development</h3>
+          <p class="svc-desc">Modern, fast, and fully responsive websites built from scratch — from sleek landing pages to complex multi-page platforms with rich interactive features.</p>
+          <div class="svc-tags"><span class="svc-tag">HTML/CSS/JS</span><span class="svc-tag">Bootstrap 5</span><span class="svc-tag">Responsive</span></div>
+        </div>
+        <div class="svc-card fade-up d1">
+          <div class="svc-icon"><i class="fas fa-server"></i></div>
+          <h3 class="svc-title">Full-Stack Applications</h3>
+          <p class="svc-desc">End-to-end web apps with server-side logic, database integration, admin CMS dashboards, and email notifications — built for real-world deployment.</p>
+          <div class="svc-tags"><span class="svc-tag">Node.js</span><span class="svc-tag">Express.js</span><span class="svc-tag">SQL</span></div>
+        </div>
+        <div class="svc-card fade-up d2">
+          <div class="svc-icon"><i class="fas fa-fire-alt"></i></div>
+          <h3 class="svc-title">Firebase Solutions</h3>
+          <p class="svc-desc">Realtime apps powered by Firebase — Firestore NoSQL, user authentication, cloud functions, and Firebase Hosting with rapid deployment cycles.</p>
+          <div class="svc-tags"><span class="svc-tag">Firebase</span><span class="svc-tag">Firestore</span><span class="svc-tag">Auth</span></div>
+        </div>
+        <div class="svc-card fade-up d3">
+          <div class="svc-icon"><i class="fas fa-palette"></i></div>
+          <h3 class="svc-title">UI/UX Design & Polish</h3>
+          <p class="svc-desc">Pixel-perfect, memorable interfaces with smooth animations, micro-interactions, and immersive user experiences across all screen sizes.</p>
+          <div class="svc-tags"><span class="svc-tag">CSS Animations</span><span class="svc-tag">Three.js</span><span class="svc-tag">Canvas</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════ PROJECTS ═══════════ -->
+  <section id="projects">
+    <div class="container">
+      <div class="proj-header">
+        <div class="fade-up">
+          <h2 class="sec-title">Featured <span>Projects</span></h2>
+        </div>
+        <div class="filters fade-up d1">
+          <button class="f-btn active" data-filter="all">All</button>
+          <button class="f-btn" data-filter="fullstack">Full-Stack</button>
+          <button class="f-btn" data-filter="firebase">Firebase</button>
+          <button class="f-btn" data-filter="frontend">Frontend</button>
+        </div>
+      </div>
+
+      <div class="proj-grid" id="projGrid">
+
+        <article class="proj-card fade-up" data-cat="fullstack">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#1a0533,#0d1b4b)">
+            <span class="thumb-emoji">🦷</span>
+            <div class="thumb-overlay">
+              <a href="#" class="btn-sm-primary" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+              <a href="#" class="btn-sm-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <p class="proj-cat">Full-Stack · Healthcare</p>
+            <h3 class="proj-title">PearlCare Dental Clinic</h3>
+            <p class="proj-desc">Full-stack clinic system with appointment booking (conflict detection), admin CMS, photo upload workflow, and Nodemailer notifications. University assignment — production-level.</p>
+            <div class="proj-stack">
+              <span class="s-pill">Node.js</span><span class="s-pill">Express</span><span class="s-pill">EJS</span><span class="s-pill">sql.js</span><span class="s-pill">Bootstrap 5</span>
+            </div>
+            <div class="proj-links">
+              <a href="#" class="btn btn-ghost" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-ghost" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-card fade-up d1" data-cat="firebase">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#003366,#006699)">
+            <span class="thumb-emoji">✨</span>
+            <div class="thumb-overlay">
+              <a href="#" class="btn-sm-primary" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+              <a href="#" class="btn-sm-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <p class="proj-cat">Firebase · Healthcare</p>
+            <h3 class="proj-title">BrightSmile Dental Clinic</h3>
+            <p class="proj-desc">Firebase-powered clinic site with full admin CMS, user auth, Firestore CRUD, and strict modular ES6 JS architecture across 30 files.</p>
+            <div class="proj-stack">
+              <span class="s-pill">Firebase</span><span class="s-pill">Firestore</span><span class="s-pill">ES Modules</span><span class="s-pill">HTML/CSS</span>
+            </div>
+            <div class="proj-links">
+              <a href="#" class="btn btn-ghost" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-ghost" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-card fade-up d2" data-cat="frontend">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#1a3a1a,#2d5a1b)">
+            <span class="thumb-emoji">🏛️</span>
+            <div class="thumb-overlay">
+              <a href="#" class="btn-sm-primary" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+              <a href="#" class="btn-sm-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <p class="proj-cat">Frontend · Fintech · Uganda</p>
+            <h3 class="proj-title">CBS PEWOSA — SACCO</h3>
+            <p class="proj-desc">9-page Buganda Kingdom SACCO site — 3D canvas hero, particle effects, loan calculator, masonry gallery, newsroom. 36/36 Playwright tests passed.</p>
+            <div class="proj-stack">
+              <span class="s-pill">HTML/CSS/JS</span><span class="s-pill">Canvas API</span><span class="s-pill">AOS</span><span class="s-pill">Playwright</span>
+            </div>
+            <div class="proj-links">
+              <a href="#" class="btn btn-ghost" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-ghost" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-card fade-up" data-cat="fullstack">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#2d1b00,#5c3d00)">
+            <span class="thumb-emoji">🏫</span>
+            <div class="thumb-overlay">
+              <a href="#" class="btn-sm-primary" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+              <a href="#" class="btn-sm-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <p class="proj-cat">Full-Stack · EdTech · Uganda</p>
+            <h3 class="proj-title">Uganda School Portal</h3>
+            <p class="proj-desc">School platform with MTN MoMo, Airtel Money, Pesapal, Africa's Talking SMS, DPPA 2019 compliance, NCDC curriculum structure, and student portal.</p>
+            <div class="proj-stack">
+              <span class="s-pill">Firebase</span><span class="s-pill">MTN MoMo</span><span class="s-pill">Pesapal</span><span class="s-pill">HTML/CSS/JS</span>
+            </div>
+            <div class="proj-links">
+              <a href="#" class="btn btn-ghost" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-ghost" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-card fade-up d1" data-cat="frontend">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#0a1628,#1a3260)">
+            <span class="thumb-emoji">🏨</span>
+            <div class="thumb-overlay">
+              <a href="#" class="btn-sm-primary" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+              <a href="#" class="btn-sm-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <p class="proj-cat">Frontend · Hospitality</p>
+            <h3 class="proj-title">Epic Hotel — Kampala</h3>
+            <p class="proj-desc">Luxury hotel site with Three.js particle hero, GSAP ScrollTrigger, CSS 3D card tilt physics, magnetic buttons, and Navy/Gold Liquid Glass aesthetic.</p>
+            <div class="proj-stack">
+              <span class="s-pill">Three.js</span><span class="s-pill">GSAP</span><span class="s-pill">CSS 3D</span><span class="s-pill">HTML/CSS/JS</span>
+            </div>
+            <div class="proj-links">
+              <a href="#" class="btn btn-ghost" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-ghost" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-card fade-up d2" data-cat="frontend">
+          <div class="proj-thumb" style="background:linear-gradient(135deg,#2d1400,#5c2800)">
+            <span class="thumb-emoji">🍽️</span>
+            <div class="thumb-overlay">
+              <a href="#" class="btn-sm-primary" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+              <a href="#" class="btn-sm-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <p class="proj-cat">Frontend · F&amp;B</p>
+            <h3 class="proj-title">Savannah Bites Restaurant</h3>
+            <p class="proj-desc">Premium restaurant site for a Kampala African/Continental cuisine brand — full menu system, sticky category nav, bold product cards, KFC-inspired UX.</p>
+            <div class="proj-stack">
+              <span class="s-pill">HTML/CSS/JS</span><span class="s-pill">CSS Grid</span><span class="s-pill">Flexbox</span><span class="s-pill">Animations</span>
+            </div>
+            <div class="proj-links">
+              <a href="#" class="btn btn-ghost" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-ghost" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /proj-grid -->
+    </div>
+  </section>
+
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head fade-up">
+        <h2 class="sec-title">Let's Work <span>Together</span></h2>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-info fade-up">
+          <p class="contact-desc">
+            Whether you need a full website built from scratch, a Firebase-powered app,
+            or want to collaborate on something that makes real impact — I'm open to conversations.
+            Let's build something great together.
+          </p>
+          <div class="c-methods">
+            <a href="mailto:kabuyesharif30@gmail.com" class="c-method">
+              <div class="c-icon"><i class="fas fa-envelope"></i></div>
+              <div><p class="c-lbl">Email me at</p><p class="c-val">kabuyesharif30@gmail.com</p></div>
+            </a>
+            <a href="tel:+256709553026" class="c-method">
+              <div class="c-icon"><i class="fas fa-phone"></i></div>
+              <div><p class="c-lbl">Call or SMS</p><p class="c-val">+256 709 553 026</p></div>
+            </a>
+            <div class="c-method">
+              <div class="c-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div><p class="c-lbl">Based in</p><p class="c-val">Kampala, Uganda 🇺🇬</p></div>
+            </div>
+          </div>
+          <a href="https://wa.me/256709553026?text=Hi%20Kabuye%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project."
+             class="wa-btn" target="_blank" rel="noopener">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-form-col fade-up d1">
+          <form class="cform" id="cform">
+            <div class="form-row">
+              <div class="fg">
+                <label for="fname">Your Name</label>
+                <input type="text" id="fname" name="name" placeholder="John Doe" minlength="2" maxlength="50" autocomplete="name" required />
+              </div>
+              <div class="fg">
+                <label for="femail">Email Address</label>
+                <input type="email" id="femail" name="email" placeholder="john@example.com" autocomplete="email" required />
+              </div>
+            </div>
+            <div class="fg">
+              <label for="fsubject">Subject</label>
+              <input type="text" id="fsubject" name="subject" placeholder="Project Inquiry · Collaboration · Other" minlength="3" maxlength="100" required />
+            </div>
+            <div class="fg">
+              <label for="fmsg">Message</label>
+              <textarea id="fmsg" name="message" placeholder="Tell me about your project, idea, or question…" minlength="10" maxlength="1000" required></textarea>
+            </div>
+            <div class="form-success" id="fSuccess" aria-live="polite">
+              <i class="fas fa-check-circle"></i> Message sent! I'll respond within 24 hours.
+            </div>
+            <button type="submit" class="submit-btn" id="submitBtn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">KS.</div>
+        <p class="footer-copy">© 2025 Kabuye Sharif &nbsp;·&nbsp; kabuyesharif30@gmail.com</p>
+        <div class="socials">
+          <a href="#" class="soc" title="GitHub" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+          <a href="#" class="soc" title="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://wa.me/256709553026" class="soc" title="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:kabuyesharif30@gmail.com" class="soc" title="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
